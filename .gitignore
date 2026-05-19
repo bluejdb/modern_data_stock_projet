@@ -1,0 +1,14 @@
+# Ne pas envoyer les données brutes téléchargées localement
+data/
+
+# Ne pas envoyer les fichiers de compilation Python
+**/__pycache__/
+*.pyc
+
+# Exclure les fichiers de rapport rédigés
+Projet.docx
+Projet.pdf
+
+# Ignorer d'éventuels dossiers de logs ou de stockage de base de données local
+postgres_data/
+logs/
